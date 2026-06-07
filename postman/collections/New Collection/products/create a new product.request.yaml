@@ -1,0 +1,32 @@
+$kind: http-request
+name: create a new product
+url: http://localhost:8000/api/v1/products
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"Gaming Mouse\",\r
+
+    \  \"description\": \"RGB Gaming Mouse\",\r
+
+    \  \"price\": 1999,\r
+
+    \  \"category\": \"Accessories\",\r
+
+    \  \"stock\": 25,\r
+
+    \  \"images\": [\r
+
+    \    {\r
+
+    \      \"public_id\": \"mouse1\",\r
+
+    \      \"url\": \"https://example.com/mouse.jpg\"\r
+
+    \    }\r
+
+    \  ]\r
+
+    }"
+order: 841364192257015

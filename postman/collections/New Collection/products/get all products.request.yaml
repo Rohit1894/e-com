@@ -1,0 +1,5 @@
+$kind: http-request
+name: get all products
+url: http://localhost:8000/api/v1/products
+method: GET
+order: 1780850291758

@@ -1,0 +1,5 @@
+$kind: http-request
+name: delete product
+url: http://localhost:8000/api/v1/product/6a25a62c743cc874e3b64d52
+method: DELETE
+order: 3234521235164474
